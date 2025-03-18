@@ -1,4 +1,4 @@
-Chapter A : Kangto
+
 Install Now! [Google Play Store](https://play.google.com/store/apps/details?id=com.pourush.kangto&hl=en)
 
 ![Feat_Graphic](https://github.com/user-attachments/assets/5e92a541-7a67-476a-80a8-91338277b2aa)
